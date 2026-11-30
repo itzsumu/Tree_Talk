@@ -2,6 +2,10 @@
 
 A frontend-only nature community platform featuring posts, events, a marketplace, and user profiles.
 
+## Screenshot
+
+![TreeTalk homepage](https://raw.githubusercontent.com/itzsumu/Sumaiya-Islam/main/treetalk-preview.png)
+
 ## Pages
 
 Home, Posts, Events, Marketplace, Profile, Login / Sign Up
